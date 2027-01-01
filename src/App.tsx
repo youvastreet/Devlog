@@ -3,7 +3,7 @@ import Header from './components/Header'
 function App() {
   return (
     <main>
-      <Header />
+      <Header subtitle="Hello" title="Devlog" />
     </main>
   )
 }

@@ -1,8 +1,13 @@
-function Header(){
+type HeaderProps = {
+    subtitle: string,
+    title: string
+}
+
+function Header({subtitle, title} : HeaderProps){
     return(
     <header>
-      <h1>DevLog</h1>
-      <p>Mon journal d'apprentissage</p>
+      <h1>{title}</h1>
+      <p>{subtitle}</p>
     </header>
     )
 }
