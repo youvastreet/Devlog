@@ -1,4 +1,5 @@
 import Header from './components/Header'
+import SessionItem from './components/SessionItem'
 
 const sessions = [
   {id: 1, title: 'Create a component'},
@@ -11,9 +12,9 @@ function App() {
     <main>
       <Header subtitle="My learning journal" title="Devlog" />
       <ul>
-        {sessions.map((session) =>
-          <li key={session.id}>{session.title}</li>
-        )}
+        {sessions.map((session) => (
+          <SessionItem key={session.id} title={session.title} />
+        ))}
       </ul>
     </main>
   )
